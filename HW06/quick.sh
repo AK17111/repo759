@@ -1,4 +1,3 @@
-cat > quick.sh << 'EOF'
 #!/bin/bash
 #SBATCH --job-name=hw06_quick
 #SBATCH --gres=gpu:1
