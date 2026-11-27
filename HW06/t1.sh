@@ -1,4 +1,3 @@
-cat > t1.sh << 'EOF'
 #!/bin/bash
 #SBATCH --job-name=hw06_t1
 #SBATCH --gres=gpu:1
